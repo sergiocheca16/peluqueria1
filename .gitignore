@@ -1,0 +1,19 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Builds
+peluqueria-front/build/
+peluqueria-back/build/
+
+# Entornos
+.env
+.env.*
+
+# Mac / Windows archivos temporales
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
