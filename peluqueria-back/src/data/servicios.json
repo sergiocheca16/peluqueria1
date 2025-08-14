@@ -1,0 +1,7 @@
+[
+  { "id": 1, "nombre": "Corte de pelo", "precio": 15, "imagen": "/images/cortepelo.png" },
+  { "id": 2, "nombre": "Barba", "precio": 10, "imagen": "/images/barba.png" },
+  { "id": 3, "nombre": "Corte + Barba", "precio": 20,  "imagen": "/images/corte+barba.png" },
+  { "id": 4, "nombre": "Cejas navaja/pinzas", "precio": 8, "imagen": "/images/cejas.png" },
+  { "id": 5, "nombre": "Corte + Barba + Cejas", "precio": 25, "imagen": "images/completo.png" }
+]

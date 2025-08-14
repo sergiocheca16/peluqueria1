@@ -1,0 +1,334 @@
+/* ====== ESTILOS GENERALES ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Arial", sans-serif;
+  background-color: rgb(0, 0, 0);
+  color: #333;
+  line-height: 1.6;
+  margin: 0;
+  /*padding-top: 120px; */
+}
+
+h1, h2, h3 {
+  font-weight: bold;
+  color: white;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* Contenedor root */
+#root {
+  width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  /*padding-top: 100px;*/
+}
+
+/* ====== BARRA SUPERIOR ====== */
+.top-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #444;
+  padding: 5px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1001;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.social-icons a {
+  color: white;
+  margin-right: 15px;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #baa58a;
+}
+
+.top-nav a {
+  color: white;
+  margin-left: 15px;
+  font-size: 16px;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.top-nav a:hover {
+  color: #baa58a;
+}
+
+/* ====== HEADER PRINCIPAL ====== */
+.main-header {
+  position: fixed;
+  top: 30px;
+  left: 0;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.825);
+  padding: 15px 0;
+  text-align: center;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  clip-path: ellipse(75% 90% at 50% 0%);
+}
+
+.main-header h1 {
+  margin: 0;
+  font-size: 28px;
+  color: white;
+  padding-bottom: 10px;
+}
+
+.logo {
+  width: 5%;
+  height: 5%;
+  margin: 1px;
+}
+
+/* ====== LOBBY ====== */
+.lobby {
+  height: 100vh;
+  background-image: url("/public/lobby.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  justify-content: center; 
+  gap: 15px; 
+}
+
+.lobby h1 {
+  color: white;
+  font-size: 5rem;
+  text-shadow: 2px 2px 8px rgba(0,0,0,3);
+}
+
+.botones {
+  display: flex;              
+  gap: 20px;                  
+}
+
+.botones-lobby {
+  background-color: #baa58a;
+  color: white;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 1rem;
+  padding: 10px 20px;      
+}
+
+.botones-lobby:hover {
+  background-color: #96846d;
+}
+
+
+/* ====== SERVICIOS ====== */
+.servicios-layout {
+  display: flex;
+  width: 100%;
+}
+
+.servicios-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  background-color: whitesmoke;
+}
+
+.servicios-lista li {
+  padding: 20px;
+  cursor: pointer;
+  border-bottom: 1px solid #ccc;
+  transition: background-color 0.3s;
+  font-weight: bold;
+}
+
+.servicios-lista li:hover,
+.servicios-lista li.activo {
+  background-color: #baa58a;
+  color: white;
+}
+
+.servicio-imagen {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+}
+
+.servicio-imagen img {
+  width: 100%;       
+  height: 333px;   
+  object-fit: cover; 
+}
+
+/* ====== FORMULARIO RESERVA ====== */
+#reserva-cita {
+  background-image: url('/fondoform.png'); /* Cambia la ruta a tu imagen */
+  background-size: cover;      /* La imagen ocupa todo el contenedor */
+  background-position: center; /* Centra la imagen */
+  background-repeat: no-repeat;
+  padding: 40px 20px;          /* Espacio alrededor del form */
+  display: flex;
+  justify-content: center;      /* Centra horizontalmente el form */
+}
+
+form {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  margin: 20px auto;
+  width: 100%;
+  max-width: 600px; /* ajusta aquí el ancho del form */
+}
+
+input, select, button {
+  font-family: inherit;
+  font-size: 14px;
+}
+
+input, select {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  background-color: #baa58a;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #96846d;
+}
+
+.reservar-btn {
+  background-color: #baa58a;
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  cursor: pointer;
+}
+
+.reservar-btn:hover {
+  background-color: #96846d;
+}
+
+/* ====== TABLA DE RESERVAS ====== */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 15px;
+}
+
+thead {
+  background-color: #ffb6c1;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+}
+
+thead th {
+  background-color: #baa58a; /* encabezado */
+}
+
+tbody tr {
+  background-color: #f0f0f0; /* todas las filas de datos */
+}
+
+
+/* ====== UBICACIÓN ====== */
+
+.location-section {
+  width: 100%;
+  text-align: center;
+  background-color: black;
+}
+
+.location-section h2 {
+  color: white;
+  font-weight: bold;
+}
+
+.location-section p {
+  color: white;
+  font-weight: bold;
+  padding-bottom: 5px;
+}
+
+/* ====== FOOTER ====== */
+footer {
+  background-color: #444;
+  color: white;
+  padding: 15px;
+  text-align: center;
+  font-size: 14px;
+  margin-top: auto;
+}
+
+footer p {
+  margin: 5px 0;
+}
+
+.page-section {
+  box-sizing: border-box;
+  padding: 140px 0 20px;
+  padding: 20px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex: 1;
+}
+
+.page-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.scroll-top-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px; /* ahora está a la derecha */
+  background-color: #baa58a;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  font-size: 20px;
+  border-radius: 8px; /* esquinas un poco redondeadas */
+  cursor: pointer;
+  box-shadow: 0px 4px 6px rgba(0,0,0,0.2);
+  z-index: 2000;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.scroll-top-btn:hover {
+  background-color: #96846d;
+  transform: scale(1.1);
+}
+
+
